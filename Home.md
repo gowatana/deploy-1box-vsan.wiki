@@ -12,6 +12,7 @@ Welcome to the deploy-1box-vsan wiki!
 
 * [環境準備](https://github.com/gowatana/deploy-1box-vsan/wiki/Base-Setup)
 * [vSAN セットアップ](https://github.com/gowatana/deploy-1box-vsan/wiki/vSAN-Setup)
+* [vSAN セットアップ (Linux 版)](https://github.com/gowatana/deploy-1box-vsan/wiki/vSAN-Setup-from-Linux)
 * [ラボの初期化](https://github.com/gowatana/deploy-1box-vsan/wiki/Destroy-vSAN)
 
 説明[ブログ](https://github.com/gowatana/deploy-1box-vsan/wiki/Blogs)は古いので更新予定。
