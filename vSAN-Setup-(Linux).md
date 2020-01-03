@@ -34,14 +34,14 @@ root@vm01 [ ~ ]# git clone https://github.com/gowatana/deploy-1box-vsan.git
 PowerCLI の起動
 
 ```
-root@vm01 [ ~ ]# docker run -it --rm -v /root/deploy-1box-vsan:/deploy-1box-vsan vmware/powerclicore
+root@vm01 [ ~ ]# docker run -it --rm -v /root/deploy-1box-vsan:/deploy-1box-vsan -w /deploy-1box-vsan vmware/powerclicore
 PowerShell 6.2.3
 Copyright (c) Microsoft Corporation. All rights reserved.
 
 https://aka.ms/pscore6-docs
 Type 'help' to get help.
 
-PS /root>
+PS /deploy-1box-vsan>
 ```
 
 ## PowerCLI
@@ -49,7 +49,7 @@ PS /root>
 バージョン
 
 ```
-PS /root> Get-Module -ListAvailable VMware.PowerCLI | select Version
+PS /deploy-1box-vsan> Get-Module -ListAvailable VMware.PowerCLI | select Version
 
 Version
 -------
@@ -60,6 +60,5 @@ Version
 クラスタの作成
 
 ```
-PS /root> cd /deploy-1box-vsan/
 PS /deploy-1box-vsan> ./setup_vSAN-Cluster.ps1 ./configs/base-env/env_home-lab-01.ps1 ./configs/cluster/conf_vSAN-Cluster-01_Hybrid.ps1
 ```
