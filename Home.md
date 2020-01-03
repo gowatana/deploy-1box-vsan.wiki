@@ -1,18 +1,12 @@
 Welcome to the deploy-1box-vsan wiki!  
-ネステッド vSAN ラボを構築するための工夫  
+ネステッド vSAN ラボを構築するための工夫
 
 想定環境
 * vSphere 6.7
 * PowerCLI 11.x
 * Windows 10 (PowerShell 5.1) / Linux (Docker vmware/powerclicore)
 
-# Blogs
-
-* <https://communities.vmware.com/people/gowatana/blog/2018/10/21/vsan-1box-1>
-* <https://communities.vmware.com/people/gowatana/blog/2018/10/22/vsan-1box-2>
-* <https://communities.vmware.com/people/gowatana/blog/2018/10/23/vsan-1box-3>
-* <https://communities.vmware.com/people/gowatana/blog/2018/10/24/vsan-1box-4>
-* <https://communities.vmware.com/people/gowatana/blog/2018/11/01/vsan-1box-5>
+説明[ブログ](https://github.com/gowatana/deploy-1box-vsan/wiki/Blogs)は古いので更新予定。
 
 # 環境準備
 
