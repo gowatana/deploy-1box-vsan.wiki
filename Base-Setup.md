@@ -11,11 +11,11 @@ CLI で VCSA をデプロイする。
 ```
 PS> F:/vcsa-cli-installer/win32/vcsa-deploy.exe install `
 --no-esx-ssl-verify --accept-eula --precheck-only `
-～/lab-vcsa-67u3.json
+./deploy-1box-vsan/setup/lab-vcsa-67u3.json
 
 PS> F:\vcsa-cli-installer\win32\vcsa-deploy.exe install `
 --no-esx-ssl-verify --accept-eula `
-～/lab-vcsa-67u3.json
+./deploy-1box-vsan/setup/lab-vcsa-67u3.json
 ```
 
 ## PowerCLIでのVCへの接続
