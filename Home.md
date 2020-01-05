@@ -16,3 +16,6 @@ Welcome to the deploy-1box-vsan wiki!
 * [ラボの初期化](https://github.com/gowatana/deploy-1box-vsan/wiki/Destroy-vSAN)
 
 説明[ブログ](https://github.com/gowatana/deploy-1box-vsan/wiki/Blogs)は古いので更新予定。
+
+***
+![vSAN-Lab-Image](https://github.com/gowatana/deploy-1box-vsan/blob/add-lab-images/images/vsan-1box-setup-2019.png)
