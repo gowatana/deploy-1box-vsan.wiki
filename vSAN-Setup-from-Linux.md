@@ -60,5 +60,5 @@ Version
 クラスタの作成
 
 ```
-PS /deploy-1box-vsan> ./setup_vSAN-Cluster.ps1 ./configs/base-env/env_home-lab-01.ps1 ./configs/cluster/conf_vSAN-Cluster-01_Hybrid.ps1
+PS /deploy-1box-vsan> ./setup_vSAN-Cluster.ps1 ./configs/cluster/conf_vSAN-Cluster-01_Hybrid.ps1
 ```
