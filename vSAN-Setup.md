@@ -28,5 +28,5 @@ PowerCLI> ./lab_setup.ps1 ./configs/cluster/conf_lab-vc-01_vsan-cluster-01_Hybri
 
 ```
 PowerCLI> cd ./deploy-1box-vsan/
-PowerCLI> ./setup_vSAN-Cluster.ps1 ./configs/cluster/conf_lab-vc-01_vsan-cluster-04-WTS.ps1 create
+PowerCLI> ./lab_setup.ps1 ./configs/cluster/conf_lab-vc-01_vsan-cluster-04-WTS.ps1 create
 ```
