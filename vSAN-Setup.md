@@ -1,22 +1,26 @@
 # vSAN Cluster
 
-ラボ環境にあわせて、設定情報を config_vSAN-Cluster-01.ps1 のようなファイルを作成。
+ラボ環境にあわせて、設定情報を記載した conf_lab-vc-01_vsan-cluster-01_Hybrid.ps1 のようなファイルを作成。
 
 * $args[0]: デプロイする vSAN クラスタのパラメータ ファイル
-  * 例: ./configs/cluster/conf_vSAN-Cluster-01_Hybrid.ps1
-* このファイルから ./configs/base-env/env_home-lab-01.ps1 も読み込む。
+  * 例: ./configs/cluster/conf_lab-vc-01_vsan-cluster-01_Hybrid.ps1
+  * このファイルから、他のパラメータ ファイルも読み込む。
+* $args[0]: セットアップは create。（pretest / create /delete を指定可能)
+
+前提環境の確認。
 
 ```
-PowerCLI> ./setup_vSAN-Cluster.ps1 ./configs/cluster/conf_vSAN-Cluster-01_Hybrid.ps1
+PowerCLI> cd ./deploy-1box-vsan/
+PowerCLI> ./lab_setup.ps1 ./configs/cluster/conf_lab-vc-01_vsan-cluster-01_Hybrid.ps1 pretest
 ```
 
-or
+ネステッド vSphere / vSAN クラスタの作成。
 
 ```
-PowerCLI> ./setup_vSAN-Cluster.ps1 ./configs/cluster/conf_vSAN-Cluster-02_AllFlash.ps1
+PowerCLI> ./lab_setup.ps1 ./configs/cluster/conf_lab-vc-01_vsan-cluster-01_Hybrid.ps1 create
 ```
 
-# vSAN Witness VA and 2-Node vSAN
+# 2-Node vSAN (WTS) の例
 
 * 事前に Witness VA の .ova ファイルをデプロイしておく。
 * Witness VA のクローン / ネットワーク設定 / VC 登録が実行される。
@@ -24,16 +28,5 @@ PowerCLI> ./setup_vSAN-Cluster.ps1 ./configs/cluster/conf_vSAN-Cluster-02_AllFla
 
 ```
 PowerCLI> cd ./deploy-1box-vsan/
-PowerCLI> ./setup_vSAN-Cluster.ps1 ./configs/cluster/conf_vSAN-Cluster-04_WTS.ps1
-```
-
-# vSAN Witness VA Only
-
-* 事前に Witness VA の .ova ファイルをデプロイしておく。
-* Witness VA のクローン / ネットワーク設定 / VC 登録が実行される。
-* ストレッチクラスタ作成時に、監視ホストとしてこの Witness VA を指定する。
-
-```
-PowerCLI> cd ./deploy-1box-vsan/
-PowerCLI> ./setup_vSAN-Cluster.ps1 ./configs/witness/conf_Witness-VA_192.168.1.37.ps1
+PowerCLI> ./setup_vSAN-Cluster.ps1 ./configs/cluster/conf_lab-vc-01_vsan-cluster-04-WTS.ps1 create
 ```
