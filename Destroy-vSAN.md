@@ -7,5 +7,5 @@ vSAN ラボの初期化
 
 ```
 PowerCLI> cd ./deploy-1box-vsan/
-PowerCLI> ./destroy_vSAN-Cluster.ps1 ./configs/cluster/conf_vSAN-Cluster-01_Hybrid.ps1
+PowerCLI> ./lab_setup.ps1 ./configs/cluster/conf_lab-vc-01_vsan-cluster-01_Hybrid.ps1 delete
 ```
