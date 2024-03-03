@@ -3,9 +3,9 @@ Welcome to the deploy-1box-vsan wiki!
 
 ## 想定環境
 
-* vSphere 7.0
-* PowerCLI 12.x
-* Windows 10 (PowerShell 5.1) / Linux (Docker vmware/powerclicore)
+* vSphere 7.0 - 8.0
+* PowerCLI 13.x
+* Windows 10 (PowerShell 5.1) / PowerShell Core 7.4 / Linux (Docker vmware/powerclicore)
 * ハードウェアは、Intel NUC 1台から（CPU: Core i5、SSD: 500GB 程度～）
 
 ## 実行方法
