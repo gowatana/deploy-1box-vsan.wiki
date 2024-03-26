@@ -15,7 +15,10 @@ Welcome to the deploy-1box-vsan wiki!
 * [vSAN クラスタのセットアップ (Linux 版)](https://github.com/gowatana/deploy-1box-vsan/wiki/vSAN-Setup-from-Linux)
 * [vSAN クラスタの削除](https://github.com/gowatana/deploy-1box-vsan/wiki/Destroy-vSAN)
 
-説明[ブログ](https://github.com/gowatana/deploy-1box-vsan/wiki/Blogs)は古いので更新予定。
+説明[ブログ](https://github.com/gowatana/deploy-1box-vsan/wiki/Blogs)はこちら。
 
 ***
-![vSAN-Lab-Image](https://github.com/gowatana/deploy-1box-vsan/blob/master/images/vsan-1box-setup-2021.png)
+自動化ツールのイメージ
+![vSAN-Lab-Image](./images/vsan-deploy-tool-image.png)
+VM テンプレートのクローン
+![ESXi-VM-Clone-Image](./images/esxi-vm-template.png)

@@ -1,4 +1,14 @@
-ブログは古いので更新するつもり。
+ブログは随時更新中。
+
+# 2024年版（随時更新中）
+
+vSphere / vSAN ラボを構築するための工夫。
+* [Part-01: ネステッド構成の概要](https://vm.gowatana.jp/entry/2024/03/05/225512)
+* [Part-02: ESXi VM の作成](https://vm.gowatana.jp/entry/2024/03/25/235739)
+* [Part-03: 自宅ラボでのネステッド vSAN 自動構築（2024 年版）](https://vm.gowatana.jp/entry/2024/03/26/235828)
+
+
+# 過去遺産
 
 * 図解 ネステッド vSAN ラボ。
   * <https://communities.vmware.com/people/gowatana/blog/2018/10/21/vsan-1box-1>
